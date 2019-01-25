@@ -40,3 +40,5 @@ le remote repository : c'est la base de donnée github, quand on push le code, e
 Sources :
 GIT The utimate guide for beginners to learn the basic functionnality of git version control system, Dennis hutten, Amazon Distribution
 wikipédia et développer.net pour les règles de versionnage
+
+[Règles de versionnage logiciel](https://www.developpez.net/forums/d22800/general-developpement/langages-programmation/nommer-versions-d-application/)
