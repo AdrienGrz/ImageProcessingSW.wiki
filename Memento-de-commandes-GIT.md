@@ -1,0 +1,153 @@
+# GIT command lines Wiki
+
+[Edit: cas du projet gitlab mais même process pour le projet github]
+// confirm that the version is installed
+
+git --version
+
+// configuration
+
+git config  --global user.name "Adrien"
+
+git config --global user.email "adrien.grzesiak@gmail.com"
+
+git config --list
+
+
+// help manual
+
+git  --help
+
+
+// list files and hidden files
+
+ls -la
+
+
+// stop tracking a project with git
+
+-> remove the .git files from the git directory
+
+ls -la
+
+rm -rf .git
+
+
+// see the status of track and untrack files
+
+git status
+
+
+// ignore files from the tracking
+
+touch .gitignore // create a .txt files where we can files to ignore
+
+
+//add or remove files from the staging area
+
+git add fileName
+
+git add -A
+
+git reset fileName
+
+git reset FileName.py
+
+// store the not finished function
+
+// when portions of code in files are not ready for commitment, the stash
+
+// operation allows to store the not finished code into a stockage area.
+
+// then we can pull the latest version of the repo or checkout and change branch witout loosing the ongoing work
+
+to be used once the untracked files are only the files of ongoing work
+
+git stash
+
+// recover the files from sash container
+
+git stash apply@{0} # for only the file 0
+
+git stash # recover all the files
+
+
+// commit the files
+
+git commit -m "a useful message to understand the modifications"
+
+// remove a commit before push into remote repo
+
+git commit --ammend sha-1_of_commit to_remove
+
+Note : the commit command makes changes onlyonlto to our local repository of the project. It has no effect on the remote repository. Then if we are working on a feature branch, the commit will be taken only on the local branch. No changes will be done on the master branch.
+
+
+// see the previous commits
+
+git log #to quit the command use q:+enter
+
+
+// see the 5 previous commit
+
+git log -n 5
+
+
+// see the modification in the code
+
+git diff
+
+
+// show the modifications of a commit
+
+git show sha-1_of_commit
+
+// push into the remote repository
+
+// push into the remote repo from master branch
+
+**git push -u origin master
+
+
+// use fetch and merge of a conflict occurs while pulling
+
+git fetch toto@serverName
+
+git merge HEAD_FETCH
+
+Working and managing branches
+
+git branch 	->  list the branches of the project
+
+git branch branch_name 		-> create the branch branch_name
+
+git checkout branch_name 		-> move to the new branch
+
+git checkout -b branch_name         -> create and move to the new branch
+
+git push origin branch_name         -> push to the new branch, if not create it on the remote repository as well
+
+
+# create RSA public/private key pair:
+
+into the .git directory
+ssh-keygen
+
+
+will generate a prompt user text output
+these keys need to be added to the authorized keys
+
+
+
+Add keys to authorized keys:
+
+ssh-copy-id -i ~/ssh/id_rsa.pub ..
+
+
+// add a git repo as a remote repository (remote database)
+
+git remote add origin toto@https_address_of_remote_repo
+
+// check the address of the remote repo
+
+git remote -v
