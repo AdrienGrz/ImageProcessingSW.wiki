@@ -3,7 +3,7 @@
 [Edit: cas du projet gitlab mais même process pour le projet github]
 // confirm that the version is installed
 
-git --version
+`git --version`
 
 // configuration
 
