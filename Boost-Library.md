@@ -1,6 +1,8 @@
 # Filesystem:
 
+### Define the namespace
 
+namespace fs = boost::filesystem;
 
 ### get current working directory
 std::string cwd = fs::current_path().generic_string();
