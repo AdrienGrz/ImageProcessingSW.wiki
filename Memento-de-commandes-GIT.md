@@ -81,7 +81,7 @@ to be used once the untracked files are only the files of ongoing work
 
 `git commit --ammend sha-1_of_commit to_remove`
 
-Note : the commit command makes changes onlyonlto to our local repository of the project. It has no effect on the remote repository. Then if we are working on a feature branch, the commit will be taken only on the local branch. No changes will be done on the master branch.
+Note : the commit command makes changes only to our local repository of the project. It has no effect on the remote repository. Then if we are working on a feature branch, the commit will be taken only on the local branch. No changes will be done on the master branch.
 
 
 // see the previous commits
@@ -127,6 +127,25 @@ Working and managing branches
 `git checkout -b branch_name`         -> create and move to the new branch
 
 `git push origin branch_name`         -> push to the new branch, if not create it on the remote repository as well
+
+# Merging vs rebasing:
+
+Merge greates a new commit on top of the reference branch and keep the history of the merged branch (feature branch). While rebasing will destroy the history of the feature branch (meaning data like sha-1, author...of a commit) and creates an equal amount of new commit on the top of the reference branch.
+
+See : https://www.youtube.com/watch?v=a_msiOrYLgM
+
+# merge : 
+
+1) checkout the master branch `git checkout master`
+2) merge the feature from the master branch > (master) `git merge feature_branch_name`
+3) push changes to the remote from master > (master) `git push`
+4) set upstream to the feature branch
+`git checkout feature_branch_name`
+`git push`
+5) delete the feature branch -> move to master branch abd then delete
+`git checkout master`
+`git branch -d feature_branch_name`
+
 
 
 # create RSA public/private key pair:
