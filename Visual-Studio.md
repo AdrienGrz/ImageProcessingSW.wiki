@@ -18,7 +18,7 @@ debug mode is set by default in Visual Studio.
 
 ### steps : 
 
-- line by line detailed next step. To control what is actually processed in a step. Which methods or functions are called in a function or method.
+- line by line detailed next step. To control what is actually processed in a step. Which methods or functions are called in a function or method. **Note** : The local variables will change and be the one of the step into mode, the very block in use into the step.
 - line by line next step.
 - next step to the following breakpoints or end of the program.
 
