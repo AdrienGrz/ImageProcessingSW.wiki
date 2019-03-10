@@ -36,4 +36,4 @@ When defining a breackpoint, we can right clic on the breakpoint and select **"c
 
 **CTRL + SHIFT + A:**  add new item (class, source code,...)
 
-** SHIFT + ALT + ENTER:** full screen/conventional layout
+** SHIFT + ALT + ENTER : ** full screen/conventional layout
