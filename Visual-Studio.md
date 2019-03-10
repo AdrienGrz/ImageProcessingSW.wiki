@@ -29,3 +29,11 @@ The callstack shows the current functions and methods called during the process.
 ### breackpoint with condition:
 
 When defining a breackpoint, we can right clic on the breakpoint and select **"condition"**. We can put it into a loop and use that conditional breakpoint will reach the boolean value defined for the breakpoint, let's say a particular iteration for example.
+
+# Keyboard shortcuts :
+
+**CTRL + Q :** quick launch option
+
+**CTRL + SHIFT + A:**  add new item (class, source code,...)
+
+** SHIFT + ALT + ENTER:** full screen/conventional layout
