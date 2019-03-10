@@ -1,5 +1,7 @@
 # GIT command lines Wiki
 
+# Setting up 
+
 [Edit: cas du projet gitlab mais même process pour le projet github]
 // confirm that the version is installed
 
@@ -43,6 +45,33 @@
 
 `touch .gitignore` // create a .txt files where we can files to ignore
 
+
+# create RSA public/private key pair:
+
+into the .git directory
+`ssh-keygen`
+
+
+will generate a prompt user text output
+these keys need to be added to the authorized keys
+
+
+
+Add keys to authorized keys:
+
+`ssh-copy-id -i ~/ssh/id_rsa.pub ..`
+
+
+// add a git repo as a remote repository (remote database)
+
+`git remote add origin toto@https_address_of_remote_repo`
+
+// check the address of the remote repo
+
+`git remote -v`
+
+
+# Modification and commit
 
 //add or remove files from the staging area
 
@@ -148,26 +177,28 @@ See : https://www.youtube.com/watch?v=a_msiOrYLgM
 
 
 
-# create RSA public/private key pair:
+# Git tags : 
 
-into the .git directory
-`ssh-keygen`
+** create a tag on a particular commit ->  **
+
+- checkout to the branch which has the tag
+- `git tag v1.0` 
+
+** create a tag with annotation ->  ** `git tag -a v1.0 -m "tag for release version V1.0"` 
+
+** list the tag availables ** -> `git tag`
+
+** list the tags of a group of tags** -> `git tag -l v1.*`
+
+** show the commit of the tags** -> `git show v1.0`
 
 
-will generate a prompt user text output
-these keys need to be added to the authorized keys
+## **push/delete tags to remote**
 
+push a specific tag -> `git push origin v1.0`
 
+push all the tags `git push --tags`
 
-Add keys to authorized keys:
+delete a tag on the remote -> `git push origin --delete v1.0`
 
-`ssh-copy-id -i ~/ssh/id_rsa.pub ..`
-
-
-// add a git repo as a remote repository (remote database)
-
-`git remote add origin toto@https_address_of_remote_repo`
-
-// check the address of the remote repo
-
-`git remote -v`
+delete a tag on the local branch -> `git tag -d v1.0`
